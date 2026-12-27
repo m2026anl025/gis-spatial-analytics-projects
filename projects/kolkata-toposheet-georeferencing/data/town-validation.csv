@@ -1,0 +1,5 @@
+Town,Map_pixel_x,Map_pixel_y,Georeferenced_lon,Georeferenced_lat,Reference_lon,Reference_lat,Error_km,Coordinate_source
+Kolkata / Calcutta,4160.0,1550.0,88.356648,22.580132,88.3639,22.5726,1.121,https://mapcarta.com/Kolkata
+Howrah,4000.0,1580.0,88.298587,22.570017,88.31857,22.57688,2.189,https://www.geolocatify.com/place/india/howrah.html
+Kharagpur,1310.0,2280.0,87.323040,22.334143,87.323653,22.330239,0.439,https://en.wikipedia.org/wiki/Kharagpur
+Midnapore,1310.0,2050.0,87.322819,22.411615,87.333333,22.433333,2.646,https://geographic.org/geographic_names/name.php?c=india&fid=2691&uni=-2921639
